@@ -1,3 +1,4 @@
+```
 store = {
   session: {},
   spots: {
@@ -25,3 +26,4 @@ store = {
         ReviewImages: [imagesData],
       },
     },
+```
