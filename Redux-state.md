@@ -25,5 +25,5 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-    },
+    }
 ```
