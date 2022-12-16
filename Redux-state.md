@@ -20,13 +20,10 @@ store = {
     }
 
  reviews: {
-    spot: {
-      [reviewId]: {
-        reviewData,
+       ReviewImages: [imagesData]
        User: {
           userData,
         },
-        ReviewImages: [imagesData],
-      },
+      reviewData,
     }
 ```
